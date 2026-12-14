@@ -49,6 +49,7 @@ EXTRA_CSS = """<style>
   .tri{grid-template-columns:repeat(3,1fr)}
   .brk .tbl{break-inside:auto}.brk tr{break-inside:avoid}.brk thead{display:table-header-group}
 }
+@media print{#ch6 .tbl{break-inside:auto}#ch6 tr{break-inside:avoid}#ch6 thead{display:table-header-group}} /* 한 쪽보다 긴 표 · 그림이 제목과 떨어져 빈 쪽이 생기는 것 방지 */
 </style>"""
 GNAME = {g: n for g, n, _ in GROUPS}
 NG = {g: sum(1 for t in TOOLS if t[1] == g) for g, _, _ in GROUPS}
